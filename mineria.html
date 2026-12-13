@@ -24,6 +24,42 @@
       position: relative;
       isolation: isolate;
     }
+    .topbar {
+      position: absolute;
+      top: 28px;
+      right: 32px;
+      z-index: 2;
+    }
+    .connect-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 112px;
+      padding: 12px 24px;
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 10px;
+      background: #024495;
+      color: #fff;
+      font: 600 14px/1.2 Arial, sans-serif;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(0, 25, 75, .18);
+      transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .connect-button:hover {
+      background: #0353ad;
+      transform: translateY(-1px);
+      box-shadow: 0 9px 24px rgba(0, 25, 75, .24);
+    }
+    .connect-button:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 3px;
+    }
+    @media (max-width: 600px) {
+      .topbar { top: 18px; right: 18px; }
+      .connect-button { min-width: 100px; padding: 11px 20px; }
+    }
     body::before,
     body::after {
       content: "";
@@ -54,5 +90,8 @@
   </style>
 </head>
 <body>
+  <header class="topbar">
+    <button class="connect-button" type="button">CONNECT</button>
+  </header>
 </body>
 </html>
