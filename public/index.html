@@ -16,7 +16,8 @@
       min-height: 100vh;
       overflow: hidden;
       display: grid;
-      place-items: center;
+      place-items: start center;
+      padding-top: clamp(24px, 7vh, 60px);
       background:
         radial-gradient(ellipse at 18% 46%, rgba(0, 157, 218, .48) 0%, transparent 43%),
         radial-gradient(ellipse at 78% 42%, rgba(0, 66, 220, .42) 0%, transparent 46%),
@@ -54,8 +55,8 @@
       filter: blur(48px);
     }
     .game-board {
-      width: min( min(80vw, 360px), calc(100vh - 40px));
-      aspect-ratio: 1;
+      width: min(72vw, 300px);
+      aspect-ratio: 50 / 38;
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
       grid-template-rows: repeat(5, minmax(0, 1fr));
@@ -77,13 +78,13 @@
       min-width: 0;
       min-height: 0;
       display: block;
-      object-fit: fill;
+      object-fit: contain;
       user-select: none;
       -webkit-user-drag: none;
     }
     @media (max-width: 480px) {
       .game-board {
-        width: min(86vw, 360px, calc(100vh - 32px));
+        width: min(76vw, 300px);
         row-gap: 2px;
         column-gap: 2px;
         padding: 0;
