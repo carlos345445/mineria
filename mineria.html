@@ -16,11 +16,11 @@
       min-height: 100vh;
       overflow: hidden;
       background:
-        radial-gradient(ellipse at 18% 22%, rgba(26, 87, 134, .78) 0%, transparent 42%),
-        radial-gradient(ellipse at 82% 22%, rgba(2, 83, 206, .72) 0%, transparent 43%),
-        radial-gradient(ellipse at 50% 82%, rgba(5, 111, 183, .78) 0%, transparent 48%),
-        linear-gradient(135deg, #1A5786 0%, #056FB7 48%, #0253CE 100%);
-      background-color: #056FB7;
+        radial-gradient(ellipse at 18% 46%, rgba(0, 157, 218, .48) 0%, transparent 43%),
+        radial-gradient(ellipse at 78% 42%, rgba(0, 66, 220, .42) 0%, transparent 46%),
+        radial-gradient(ellipse at 48% 100%, rgba(0, 105, 190, .38) 0%, transparent 52%),
+        linear-gradient(105deg, #087FBA 0%, #0676C5 34%, #0566C7 58%, #034FD0 100%);
+      background-color: #0566C7;
       position: relative;
       isolation: isolate;
     }
@@ -34,19 +34,20 @@
     }
     body::before {
       background:
-        linear-gradient(115deg,
-          transparent 20%,
-          rgba(255, 255, 255, .12) 42%,
-          rgba(255, 255, 255, .025) 50%,
-          transparent 72%);
+        linear-gradient(108deg,
+          transparent 18%,
+          rgba(64, 194, 255, .12) 38%,
+          rgba(255, 255, 255, .035) 49%,
+          rgba(20, 105, 255, .10) 66%,
+          transparent 82%);
       transform: scaleX(-1);
       filter: blur(34px);
     }
     body::after {
       background:
         radial-gradient(ellipse at 50% 50%,
-          rgba(255, 255, 255, .13) 0%,
-          rgba(255, 255, 255, .045) 24%,
+          rgba(43, 176, 255, .13) 0%,
+          rgba(30, 126, 255, .055) 24%,
           transparent 58%);
       filter: blur(48px);
     }
