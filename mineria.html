@@ -15,6 +15,8 @@
     body {
       min-height: 100vh;
       overflow: hidden;
+      display: grid;
+      place-items: center;
       background:
         radial-gradient(ellipse at 18% 46%, rgba(0, 157, 218, .48) 0%, transparent 43%),
         radial-gradient(ellipse at 78% 42%, rgba(0, 66, 220, .42) 0%, transparent 46%),
@@ -51,8 +53,70 @@
           transparent 58%);
       filter: blur(48px);
     }
+    .game-board {
+      width: min( min(86vw, 430px), calc(100vh - 40px));
+      aspect-ratio: 1;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-template-rows: repeat(5, minmax(0, 1fr));
+      gap: clamp(5px, 1.5vw, 10px);
+      padding: clamp(8px, 2vw, 13px);
+      border-radius: 18px;
+      background: rgba(0, 42, 104, .16);
+      border: 1px solid rgba(255, 255, 255, .22);
+      box-shadow: 0 20px 60px rgba(0, 30, 90, .18);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      position: relative;
+      z-index: 1;
+    }
+    .tile {
+      width: 100%;
+      height: 100%;
+      min-width: 0;
+      min-height: 0;
+      display: block;
+      object-fit: contain;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    @media (max-width: 480px) {
+      .game-board {
+        width: min(92vw, calc(100vh - 32px));
+        gap: 5px;
+        padding: 8px;
+        border-radius: 14px;
+      }
+    }
   </style>
 </head>
 <body>
+  <main class="game-board" role="grid" aria-label="Grelha de jogo 5 por 5">
+        <img class="tile" src="/images/vazio.png" alt="Casa 1" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 2" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 3" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 4" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 5" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 6" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 7" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 8" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 9" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 10" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 11" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 12" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 13" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 14" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 15" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 16" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 17" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 18" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 19" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 20" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 21" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 22" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 23" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 24" role="gridcell" draggable="false">
+    <img class="tile" src="/images/vazio.png" alt="Casa 25" role="gridcell" draggable="false">
+  </main>
 </body>
 </html>
