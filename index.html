@@ -73,18 +73,16 @@
       flex: 0 0 auto;
     }
     .side-rectangle {
-      display: flex;
+      position: relative;
       width: 100%;
       min-width: 0;
       min-height: 0;
-      padding: 3px;
       border-radius: 4px;
       background: #024495;
     }
     .side-rectangle-inner {
-      flex: 1 1 auto;
-      min-width: 0;
-      min-height: 0;
+      position: absolute;
+      inset: 3px;
       border-radius: 2px;
       background: #0267A5;
     }
