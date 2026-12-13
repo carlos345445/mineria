@@ -59,7 +59,8 @@
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
       grid-template-rows: repeat(5, minmax(0, 1fr));
-      gap: 2px;
+      row-gap: 2px;
+      column-gap: 2px;
       padding: 0;
       border-radius: 0;
       background: transparent;
@@ -76,14 +77,15 @@
       min-width: 0;
       min-height: 0;
       display: block;
-      object-fit: contain;
+      object-fit: fill;
       user-select: none;
       -webkit-user-drag: none;
     }
     @media (max-width: 480px) {
       .game-board {
         width: min(86vw, 360px, calc(100vh - 32px));
-        gap: 2px;
+        row-gap: 2px;
+        column-gap: 2px;
         padding: 0;
         border-radius: 0;
       }
